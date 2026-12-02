@@ -326,6 +326,29 @@
             }
           ],
           "row_sum": 1.5
+        },
+        {
+          "layout": "scan",
+          "box": "right",
+          "step": "measure",
+          "home_skip": true,
+          "lead": "Every sheet, scanned.",
+          "detail": "Our new sheet inspection machine scans each printed sheet in full and compares it with the approved artwork. Any colour deviation, missing text, registration error or smudge is flagged on its screen before the sheet moves on.",
+          "row": [
+            {
+              "image": "/images/process/press/sheet-scanner-feed.jpg",
+              "caption": "A printed sheet goes into the scanner",
+              "alt": "Operator feeding a printed Venu carton sheet into the sheet inspection machine.",
+              "ratio": 1.333
+            },
+            {
+              "image": "/images/process/press/sheet-scanner-check.jpg",
+              "caption": "Checked against the approved artwork",
+              "alt": "Operator guiding a printed sheet through the Contex sheet inspection machine, its screen showing the scan.",
+              "ratio": 1.333
+            }
+          ],
+          "row_sum": 2.667
         }
       ]
     },
