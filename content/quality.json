@@ -34,6 +34,13 @@
     "intro": "From incoming paperboard to the cartons released for delivery, our QC team records and verifies the details that protect every product, print run and customer approval.",
     "steps": [
       {
+        "title": "Colour and content check",
+        "text": "Our new sheet inspection machine scans every printed sheet in full and compares it with the approved artwork. It flags colour deviation, missing or wrong text, registration errors and print smudges automatically, so a run can be stopped and corrected before a single faulty sheet moves on.",
+        "image": "/images/process/press/sheet-scanner-check.jpg",
+        "image_2": "/images/process/press/sheet-scanner-feed.jpg",
+        "caption_2": "Each printed sheet is fed through the scanner"
+      },
+      {
         "title": "Incoming board inspection",
         "text": "Before printing begins, every batch of paper, duplex board, bleach board or film-laminated board is checked for grammage, thickness, surface condition and overall quality, and only released to cutting once it matches the specification for the job.",
         "image": "/images/quality/incoming-board-inspection-1.png",
